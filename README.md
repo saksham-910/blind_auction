@@ -24,7 +24,7 @@ It demonstrates how to use dictionaries, loops, and conditional logic in Python 
 Run the program in your terminal or IDE:
 
 ```bash
-python main.py
+blind_auction.py
 ```
 
 You’ll be prompted to:
