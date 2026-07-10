@@ -1,5 +1,5 @@
 import auction_art 
-print(auction_art.logo)
+print(auction_art.art_logo)
 dict={}
 while True:
     n=input("Enter your name:")
